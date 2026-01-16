@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Carrito</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="Font/font.css">
+    <link rel="icon" type="image/png" sizes="32x32" href="Img/favicon.png">
+
+</head>
+
+<body>
+
+
+
+    <div class container-4>
+        <img src="./Img/carrito-banner.png" class="carrito-banner" alt="carrito-banner">
+    </div>
+
+    <header>
+        <!-- barra de navegación -->
+        <nav>
+
+            <ul>
+                <li>
+                    <a href="index.html" class="btn-primary">
+                        <img src="Img/home.svg" alt="home">INICIO</a>
+                </li>
+                <li>
+                    <a href="commission.html" class="btn-secondary disabled">
+                        <img src="Img/shop.svg" alt="shop">SEGUIR COMPRANDO</a>
+                </li>
+            </ul>
+
+        </nav>
+
+
+</body>
+
+<div id="carrito-vacio" class="carrito-vacio">
+    <h3>Tu carrito está vacío</h3>
+    <img src="Img/carrito-vacio-img.png" class="carrito-vacio-img" alt="carrito-vacio-img">
+    <p>¡Agrega productos para verlos aquí!</p>
+</div>
+
+<div class="wrapper">
+
+    <aside>
+        <main>
+
+            <div class="contenedor-carrito disabled">
+                
+                <div id="carrito-productos" class="carrito-productos disabled">
+
+                    <!-- Productos agregados al carrito aparecerán aquí -->
+
+                </div>
+
+                <div id="carrito-acciones" class="carrito-acciones disabled">
+                    <div class="carrito-acciones-izquierda">
+                        <div class="producto-precio-total">
+                            <small>Precio Total:</small>
+                            <h2 id="total" class="total">000</h2>
+                        </div>
+                    </div>
+                    <div class="carrito-acciones-derecha">
+                        <a id="carrito-acciones-comprar" class="carrito-acciones-comprar btn-primary"><img src="Img/emoji-neko.svg" alt="neko icon">HACER LA COMPRA</a>
+                        <a id="carrito-acciones-vaciar" class="carrito-acciones-vaciar btn-secondary"><img src="Img/trash.svg" alt="trash icon">VACIAR CARRITO</a>
+                    </div>
+                </div>
+
+
+            </div>
+        </main>
+    </aside>
+
+    <main>
+
+        <div id="detalles-envio" class="detalles-envio disabled">
+            <h3>Detalles de envío y pago:</h3>
+            <p>El precio de los productos están valorados en USD, pero puede hacer los pagos en la moneda que prefiera;
+                acepto pagos por transferencia.
+            </p>
+        </div>
+
+    </main>
+
+</div>
+
+<div id="carrito-comprado" class="carrito-comprado disabled">
+    <h3>¡GRACIAS POR COMPRAR!</h3>
+    <img src="Img/gracias-por-comprar.png" class="gracias-por-comprar" alt="gracias-por-comprar">
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+
+<script src="./carrito.js"></script>
+
+</body>
+
+
+</html>

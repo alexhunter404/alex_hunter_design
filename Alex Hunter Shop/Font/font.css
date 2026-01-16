@@ -1,0 +1,11 @@
+@font-face {
+    font-family: "Glenn Regular";
+    src: url("Font/Glenn/BwGlennSansDEMO-Regular.otf") format("opentype");
+    font-weight: 400;
+}
+
+@font-face {
+    font-family: "Glenn Bold";
+    src: url("Font/Glenn/BwGlennSansDEMO-Black.otf") format("opentype");
+    font-weight: 900;
+}
